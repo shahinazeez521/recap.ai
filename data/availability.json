@@ -1,0 +1,11 @@
+[
+  {
+    "id": "ddb1a4f3-98f2-4c2f-bfda-80bde2304c94",
+    "day_of_week": 0,
+    "day_name": "Monday",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "duration_minutes": 30,
+    "active": true
+  }
+]
